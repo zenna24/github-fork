@@ -1,2 +1,2 @@
 # github-fork
-Hello, i'm zenna24. This is readme from fork repository
+Hello, i'm Alzena. This is readme from fork repository
